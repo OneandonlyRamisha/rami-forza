@@ -1,0 +1,86 @@
+.card {
+  display: block;
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-decoration: none;
+  background-color: var(--color-georgian-night);
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    160deg,
+    #2a2018 0%,
+    var(--color-georgian-night) 60%,
+    #0d0b08 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-slow);
+}
+
+.card:hover .imagePlaceholder {
+  transform: scale(1.04);
+}
+
+.placeholderInitial {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 300;
+  color: rgba(201, 168, 76, 0.2);
+  letter-spacing: var(--tracking-heading);
+  user-select: none;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.5rem 1.25rem 1.25rem;
+  background: linear-gradient(to top, rgba(26, 20, 16, 0.92) 0%, transparent 100%);
+  transform: translateY(30%);
+  transition: transform var(--transition-slow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.card:hover .overlay {
+  transform: translateY(0);
+}
+
+.nationality {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-aged-stone);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.card:hover .nationality {
+  opacity: 1;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.instrument {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  color: var(--color-concert-gold);
+  font-weight: 500;
+}

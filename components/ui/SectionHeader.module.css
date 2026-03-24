@@ -1,0 +1,52 @@
+.header {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.center {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rule {
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+  color: inherit;
+  max-width: 36ch;
+}
+
+.center .title {
+  max-width: 28ch;
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+  color: var(--color-aged-stone);
+  margin-top: 0.75rem;
+  max-width: 52ch;
+}
+
+.center .subtitle {
+  text-align: center;
+}
+
+/* When used inside a dark section, inherit parchment text */
+:global(.section--dark) .title,
+:global(.section--green) .title {
+  color: var(--color-white);
+}
+
+:global(.section--dark) .subtitle,
+:global(.section--green) .subtitle {
+  color: var(--color-velvet-mist);
+}

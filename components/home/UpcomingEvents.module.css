@@ -1,0 +1,37 @@
+.section {
+  /* inherits section--light */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.viewAll {
+  font-size: var(--text-body-sm);
+  color: var(--color-georgian-night);
+  letter-spacing: var(--tracking-caps);
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    justify-content: center;
+  }
+}

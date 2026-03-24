@@ -1,0 +1,215 @@
+.footer {
+  background-color: var(--color-georgian-night);
+  color: var(--color-velvet-mist);
+  border-top: 1px solid var(--color-concert-gold);
+}
+
+.inner {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1.4fr 1.4fr;
+  gap: clamp(2rem, 4vw, 4rem);
+}
+
+/* Column styling */
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-white);
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+.logo:hover {
+  color: var(--color-concert-gold);
+}
+
+.tagline {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  line-height: var(--leading-body);
+  color: var(--color-aged-stone);
+  max-width: 28ch;
+}
+
+.social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(122, 111, 101, 0.35);
+  border-radius: var(--radius-sm);
+  color: var(--color-aged-stone);
+  text-decoration: none;
+  transition: color var(--transition-base), border-color var(--transition-base), background-color var(--transition-base);
+}
+
+.socialLink:hover {
+  color: var(--color-concert-gold);
+  border-color: var(--color-concert-gold);
+  background-color: rgba(201, 168, 76, 0.06);
+}
+
+.colTitle {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-white);
+  margin-bottom: 0.25rem;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.footerLink {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  color: var(--color-aged-stone);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+.footerLink:hover {
+  color: var(--color-concert-gold);
+}
+
+.allEventsLink {
+  font-size: var(--text-body-sm);
+  color: var(--color-concert-gold);
+  margin-top: 0.5rem;
+  padding-inline: 0;
+}
+
+.contactList {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contactList p {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.contactLabel {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* Bottom bar */
+.bottomBar {
+  border-top: 1px solid rgba(122, 111, 101, 0.2);
+  padding-block: 1.25rem;
+}
+
+.bottomInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.copyright {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  color: var(--color-aged-stone);
+}
+
+.bottomRight {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.langToggle {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.langBtn {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: var(--tracking-caps);
+  color: var(--color-aged-stone);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: color var(--transition-base);
+}
+
+.langBtn:hover {
+  color: var(--color-concert-gold);
+}
+
+.langBtnActive {
+  color: var(--color-concert-gold);
+}
+
+.langDivider {
+  color: rgba(122, 111, 101, 0.4);
+  font-size: var(--text-micro);
+}
+
+.privacyLink {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  color: var(--color-aged-stone);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+.privacyLink:hover {
+  color: var(--color-concert-gold);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottomInner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

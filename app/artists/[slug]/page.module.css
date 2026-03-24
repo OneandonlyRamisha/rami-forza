@@ -1,0 +1,244 @@
+.portrait {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding-top: 72px;
+}
+
+.portraitBg {
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-georgian-night);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portraitInitial {
+  font-family: var(--font-display);
+  font-size: clamp(8rem, 18vw, 16rem);
+  font-weight: 300;
+  color: rgba(201, 168, 76, 0.07);
+  letter-spacing: -0.04em;
+  user-select: none;
+  position: absolute;
+}
+
+.portraitOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(26, 20, 16, 0.95) 0%,
+    rgba(26, 20, 16, 0.4) 50%,
+    transparent 100%
+  );
+}
+
+.portraitContent {
+  position: relative;
+  z-index: var(--z-above);
+  padding-bottom: clamp(3rem, 5vw, 5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.portraitNationality {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  font-weight: 500;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-concert-gold);
+}
+
+.portraitName {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+/* Body */
+.body {
+  /* inherits section--light */
+}
+
+.bodyInner {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: clamp(3rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.biog {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  color: var(--color-georgian-night);
+  letter-spacing: var(--tracking-heading);
+  margin-bottom: 0.5rem;
+}
+
+.biogText {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+  color: var(--color-aged-stone);
+}
+
+.pressQuotes {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.quote {
+  border-left: 3px solid var(--color-concert-gold);
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.quoteText {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--color-georgian-night);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.quoteCite {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  color: var(--color-aged-stone);
+  font-style: normal;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+/* Facts sidebar */
+.facts {
+  position: sticky;
+  top: calc(72px + 2rem);
+}
+
+.factsCard {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-velvet-mist);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: var(--shadow-card);
+}
+
+.factsTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-georgian-night);
+  letter-spacing: var(--tracking-heading);
+  margin-bottom: 0.25rem;
+}
+
+.factRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.factLabel {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-aged-stone);
+}
+
+.factValue {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  color: var(--color-georgian-night);
+  line-height: var(--leading-body);
+}
+
+.factDivider {
+  height: 1px;
+  background-color: var(--color-velvet-mist);
+}
+
+.awardsList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.awardsList li {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  color: var(--color-georgian-night);
+  padding-left: 1rem;
+  position: relative;
+}
+
+.awardsList li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-concert-gold);
+}
+
+/* Upcoming events */
+.events {
+  border-top: 1px solid var(--color-velvet-mist);
+}
+
+.eventsTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  color: var(--color-georgian-night);
+  letter-spacing: var(--tracking-heading);
+  margin-bottom: 2rem;
+}
+
+.eventsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+@media (max-width: 1024px) {
+  .bodyInner {
+    grid-template-columns: 1fr;
+  }
+
+  .facts {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .eventsGrid {
+    grid-template-columns: 1fr;
+  }
+}

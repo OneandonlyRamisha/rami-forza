@@ -1,0 +1,89 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-4px);
+}
+
+.card:hover .title {
+  color: var(--color-concert-gold);
+}
+
+.imagePlaceholder {
+  height: 180px;
+  background-color: var(--color-georgian-night);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.imagePlaceholderText {
+  font-family: var(--font-display);
+  font-size: var(--text-body-sm);
+  font-style: italic;
+  color: var(--color-aged-stone);
+  letter-spacing: var(--tracking-heading);
+}
+
+.body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.tag {
+  flex-shrink: 0;
+}
+
+.date {
+  font-family: var(--font-body);
+  font-size: var(--text-micro);
+  color: var(--color-concert-gold);
+  font-weight: 500;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: var(--leading-heading);
+  color: var(--color-georgian-night);
+  transition: color var(--transition-base);
+}
+
+.excerpt {
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  line-height: var(--leading-body);
+  color: var(--color-aged-stone);
+  flex: 1;
+}
+
+.readMore {
+  font-size: var(--text-body-sm);
+  color: var(--color-georgian-night);
+  align-self: flex-start;
+  margin-top: auto;
+}
